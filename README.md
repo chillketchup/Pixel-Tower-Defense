@@ -1,9 +1,6 @@
-Source code for a Roblox tower defense game. It's split across two places
+Codebase for the Roblox game Pixel Tower Defense
 
-- Lobby: buy towers and join games
-- Game: play a game
-
-This repository contains scripts only and can't be run on its own.
+There is unfortunately no version history as it would require downloading hundreds of place versions from Roblox and rebuilding them by hand here.
 
 ## Descriptions
 
@@ -12,7 +9,7 @@ This repository contains scripts only and can't be run on its own.
 - `.luau` = ModuleScript
 
 ```
-Game/
+Game/                                        place where games are played
   ReplicatedStorage/
     Modules/
       Health.luau                            health bars above enemies
@@ -32,7 +29,7 @@ Game/
       GameControl.client.luau                main in-game UI: voting, tower placement, upgrades, end screen
   StarterPlayer/                             animation script
 
-Lobby/
+Lobby/                                       place where players buy towers and join games
   ReplicatedStorage/
     TowerShop.luau                           tower names, prices, stats and upgrade descriptions
     SkillTreeInfo.luau                       skill trees (permanent upgrades) for towers: costs and effects
