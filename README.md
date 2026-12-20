@@ -1,14 +1,17 @@
 Source code for a Roblox tower defense game. It's split across two places
-Lobby: buy towers and join games
-Game: play a game
 
-This repository contains scripts only and can't be run on its own. 
+- Lobby: buy towers and join games
+- Game: play a game
 
-Descriptions
-.server.luau = Script
-.client.luau = LocalScript
-.luau = ModuleScript
+This repository contains scripts only and can't be run on its own.
 
+## Descriptions
+
+- `.server.luau` = Script
+- `.client.luau` = LocalScript
+- `.luau` = ModuleScript
+
+```
 Game/
   ReplicatedStorage/
     Modules/
@@ -47,3 +50,4 @@ Lobby/
     SpecialGui/
       SpecialClient.client.luau              skill tree UI
   StarterPlayer/                             animation script
+```
